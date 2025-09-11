@@ -27,7 +27,7 @@ export default function Testimonials() {
       rating: 5,
       text: "I've visited this laundry service twice now, and each time I was thoroughly impressed by the quality of service, the range of products, and the state-of-the-art machines they use. The end result of my washed clothes was nothing short of perfect, leaving them fresh and immaculate.",
       name: "Haider Ali",
-      location: "Islamabad, Pakistan"
+      location: "Lahore, Pakistan"
     }
   ];
 

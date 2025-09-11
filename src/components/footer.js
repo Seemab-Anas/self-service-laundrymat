@@ -61,18 +61,18 @@ const footer = () => {
           {/* Branch Addresses */}
           <div className="mt-8 flex flex-wrap justify-center gap-4 text-sm text-white/80">
             <div className="flex items-center gap-2">
-              <MapPin size={16} className="text-blue-300" />
-              <span>2021 Gulberg, Lahore</span>
+              <MapPin size={16} className="text-blue-300 flex-shrink-0" />
+              <span>3rd Floor, Zam Zam Tower, Main Market Gulberg, Lahore</span>
             </div>
             <div className="hidden md:block">•</div>
             <div className="flex items-center gap-2">
-              <MapPin size={16} className="text-blue-300" />
-              <span>2024 Johar Town, Lahore</span>
+              <MapPin size={16} className="text-blue-300 flex-shrink-0" />
+              <span>231 PIA Main Boulevard, Johar Town, Lahore</span>
             </div>
             <div className="hidden md:block">•</div>
             <div className="flex items-center gap-2">
-              <MapPin size={16} className="text-blue-300" />
-              <span>2025 Quaid e Azam University, Islamabad</span>
+              <MapPin size={16} className="text-blue-300 flex-shrink-0" />
+              <span>Quaid e Azam University, Islamabad</span>
             </div>
           </div>
 

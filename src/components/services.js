@@ -17,13 +17,13 @@ export default function Services() {
         </FadeInElement>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto px-4">
         {/* Wash Service */}
         <FadeInElement delay={0.1}>
-          <div className="bg-white border rounded-2xl p-10 flex flex-col items-center text-center hover:shadow-lg transition min-h-[340px]">
+          <div className="h-full bg-white border rounded-2xl p-8 flex flex-col items-center text-center hover:shadow-lg transition-all duration-300">
             <Image src="/services/1.png" width={112} height={112} alt="Wash service" />
             <h3 className="mt-6 text-2xl font-bold text-[#0B1B32]">Wash Service</h3>
-            <p className="mt-3 text-[#26415E] text-lg">
+            <p className="mt-3 text-[#26415E] text-lg flex-grow flex items-center">
               Clothes deserve more than just a rinse. Our wash service gives them a deep clean that feels fresh, gentle, and reliable every single time.
             </p>
           </div>
@@ -31,10 +31,10 @@ export default function Services() {
 
         {/* Spin dry */}
         <FadeInElement delay={0.2}>
-          <div className="bg-white border rounded-2xl p-10 flex flex-col items-center text-center hover:shadow-lg transition min-h-[340px]">
+          <div className="h-full bg-white border rounded-2xl p-8 flex flex-col items-center text-center hover:shadow-lg transition-all duration-300">
             <Image src="/services/2.png" width={112} height={112} alt="Spin dry" />
             <h3 className="mt-6 text-2xl font-bold text-[#0B1B32]">Spin Dry</h3>
-            <p className="mt-3 text-[#26415E] text-lg">
+            <p className="mt-3 text-[#26415E] text-lg flex-grow flex items-center">
               Say goodbye to heavy, dripping clothes. Our spin dry makes laundry lighter, faster, and easier to handle.
             </p>
           </div>
@@ -42,10 +42,10 @@ export default function Services() {
 
         {/* Fold Service */}
         <FadeInElement delay={0.3}>
-          <div className="bg-white border rounded-2xl p-10 flex flex-col items-center text-center hover:shadow-lg transition min-h-[340px]">
+          <div className="h-full bg-white border rounded-2xl p-8 flex flex-col items-center text-center hover:shadow-lg transition-all duration-300">
             <Image src="/services/3.png" width={112} height={112} alt="Fold service" />
             <h3 className="mt-6 text-2xl font-bold text-[#0B1B32]">Fold Service</h3>
-            <p className="mt-3 text-[#26415E] text-lg">
+            <p className="mt-3 text-[#26415E] text-lg flex-grow flex items-center">
               Nothing feels better than neatly folded clothes. We return your laundry crisp, organized, and ready to wear.
             </p>
           </div>
@@ -53,10 +53,10 @@ export default function Services() {
 
         {/* Heat Dry */}
         <FadeInElement delay={0.4}>
-          <div className="bg-white border rounded-2xl p-10 flex flex-col items-center text-center hover:shadow-lg transition min-h-[340px]">
+          <div className="h-full bg-white border rounded-2xl p-8 flex flex-col items-center text-center hover:shadow-lg transition-all duration-300">
             <Image src="/services/4.png" width={112} height={112} alt="Heat dry" />
             <h3 className="mt-6 text-2xl font-bold text-[#0B1B32]">Heat Dry</h3>
-            <p className="mt-3 text-[#26415E] text-lg">
+            <p className="mt-3 text-[#26415E] text-lg flex-grow flex items-center">
               Warm, soft, and perfectly dry. Our heat dry leaves your clothes fresh and comfortable straight from the machine.
             </p>
           </div>
@@ -64,10 +64,10 @@ export default function Services() {
 
         {/* Stain Removal */}
         <FadeInElement delay={0.5}>
-          <div className="bg-white border rounded-2xl p-10 flex flex-col items-center text-center hover:shadow-lg transition min-h-[340px]">
+          <div className="h-full bg-white border rounded-2xl p-8 flex flex-col items-center text-center hover:shadow-lg transition-all duration-300">
             <Image src="/services/5.png" width={112} height={112} alt="Stain removal" />
             <h3 className="mt-6 text-2xl font-bold text-[#0B1B32]">Stain Removal</h3>
-            <p className="mt-3 text-[#26415E] text-lg">
+            <p className="mt-3 text-[#26415E] text-lg flex-grow flex items-center">
               Spills and stains happen. We carefully treat each piece to bring back the best in your favorite clothes.
             </p>
           </div>
@@ -75,10 +75,10 @@ export default function Services() {
 
         {/* Self Laundry Service */}
         <FadeInElement delay={0.6}>
-          <div className="bg-white border rounded-2xl p-10 flex flex-col items-center text-center hover:shadow-lg transition min-h-[340px]">
+          <div className="h-full bg-white border rounded-2xl p-8 flex flex-col items-center text-center hover:shadow-lg transition-all duration-300">
             <Image src="/services/6.png" width={112} height={112} alt="Self laundry service" />
             <h3 className="mt-6 text-2xl font-bold text-[#0B1B32]">Self Laundry Service</h3>
-            <p className="mt-3 text-[#26415E] text-lg">
+            <p className="mt-3 text-[#26415E] text-lg flex-grow flex items-center">
               Your laundry, your way. Use our modern machines for a quick and easy wash and dry, all in under an hour.
             </p>
           </div>

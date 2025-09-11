@@ -142,35 +142,39 @@ export default function Hero() {
         {/* Main content with image and cards */}
         <div className="flex flex-col lg:flex-row items-center justify-center gap-8 relative">
           {/* Left side cards */}
-          <div className="flex flex-col gap-6 z-10 lg:mr-[-30px]">
+          <div className="flex flex-col gap-6 z-10 lg:mr-[-30px] items-end">
             {/* Card 1: Pakistan's First Self Service Laundromat - positioned more to the right */}
-            <div ref={card1Ref} className="bg-[#4A7AFF] text-white p-5 rounded-2xl shadow-lg max-w-xs ml-8 lg:ml-12">
-              <div className="flex items-center">
-                <div className="bg-white/20 w-12 h-12 rounded-full flex items-center justify-center">
-                  <Award className="w-6 h-6" />
+            <div ref={card1Ref} className="bg-[#4A7AFF] text-white p-6 rounded-2xl shadow-lg w-80 ml-8 lg:ml-12">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center">
+                  <div className="bg-white/20 w-12 h-12 rounded-full flex items-center justify-center">
+                    <Award className="w-6 h-6" />
+                  </div>
+                  <div className="ml-4">
+                    <h3 className="text-lg font-bold">Pakistan's First</h3>
+                    <p className="text-sm">Self Service Laundromat</p>
+                  </div>
                 </div>
-                <div className="ml-4 flex-1 mr-6">
-                  <h3 className="text-lg font-bold">Pakistan's First</h3>
-                  <p className="text-sm">Self Service Laundromat</p>
-                </div>
-                <div className="w-10 h-10 rounded-full border-2 border-white flex items-center justify-center">
-                  <span className="text-xs font-bold">1</span>
+                <div className="w-6 h-6 rounded-full bg-[#0D1E4C] flex items-center justify-center ml-4">
+                  <div className="w-2 h-2 rounded-full bg-white"></div>
                 </div>
               </div>
             </div>
             
             {/* Card 2: Dry to Dry in 1 Hour */}
-            <div ref={card2Ref} className="bg-[#4A7AFF] text-white p-5 rounded-2xl shadow-lg max-w-xs">
-              <div className="flex items-center">
-                <div className="bg-white/20 w-12 h-12 rounded-full flex items-center justify-center">
-                  <Clock className="w-6 h-6" />
+            <div ref={card2Ref} className="bg-[#4A7AFF] text-white p-6 rounded-2xl shadow-lg w-80">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center">
+                  <div className="bg-white/20 w-12 h-12 rounded-full flex items-center justify-center">
+                    <Clock className="w-6 h-6" />
+                  </div>
+                  <div className="ml-4">
+                    <h3 className="text-lg font-bold">Dry to Dry</h3>
+                    <p className="text-sm">in 1 Hour</p>
+                  </div>
                 </div>
-                <div className="ml-4 flex-1 mr-6">
-                  <h3 className="text-lg font-bold">Dry to Dry</h3>
-                  <p className="text-sm">in 1 Hour</p>
-                </div>
-                <div className="w-10 h-10 rounded-full border-2 border-white flex items-center justify-center">
-                  <span className="text-xs font-bold">2</span>
+                <div className="w-6 h-6 rounded-full bg-[#0D1E4C] flex items-center justify-center ml-4">
+                  <div className="w-2 h-2 rounded-full bg-white"></div>
                 </div>
               </div>
             </div>
@@ -190,51 +194,57 @@ export default function Hero() {
           </div>
 
           {/* Right side cards */}
-          <div className="flex flex-col gap-6 z-10 lg:ml-[-30px]">
+          <div className="flex flex-col gap-6 z-10 lg:ml-[-30px] items-start">
             {/* Card 3: Hassle Free Experience - positioned more to the left */}
-            <div ref={card3Ref} className="bg-[#4A7AFF] text-white p-5 rounded-2xl shadow-lg max-w-xs mr-8 lg:mr-12">
-              <div className="flex items-center">
-                <div className="bg-white/20 w-12 h-12 rounded-full flex items-center justify-center">
-                  <ThumbsUp className="w-6 h-6" />
+            <div ref={card3Ref} className="bg-[#4A7AFF] text-white p-6 rounded-2xl shadow-lg w-80 mr-8 lg:mr-12">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center">
+                  <div className="bg-white/20 w-12 h-12 rounded-full flex items-center justify-center">
+                    <ThumbsUp className="w-6 h-6" />
+                  </div>
+                  <div className="ml-4">
+                    <h3 className="text-lg font-bold">Hassle Free</h3>
+                    <p className="text-sm">Experience</p>
+                  </div>
                 </div>
-                <div className="ml-4 flex-1 mr-6">
-                  <h3 className="text-lg font-bold">Hassle Free</h3>
-                  <p className="text-sm">Experience</p>
-                </div>
-                <div className="w-10 h-10 rounded-full border-2 border-white flex items-center justify-center">
-                  <span className="text-xs font-bold">3</span>
+                <div className="w-6 h-6 rounded-full bg-[#0D1E4C] flex items-center justify-center ml-4">
+                  <div className="w-2 h-2 rounded-full bg-white"></div>
                 </div>
               </div>
             </div>
             
             {/* Card 4: Premium Care for Every Fabric */}
-            <div ref={card4Ref} className="bg-[#4A7AFF] text-white p-5 rounded-2xl shadow-lg max-w-xs">
-              <div className="flex items-center">
-                <div className="bg-white/20 w-12 h-12 rounded-full flex items-center justify-center">
-                  <Shirt className="w-6 h-6" />
+            <div ref={card4Ref} className="bg-[#4A7AFF] text-white p-6 rounded-2xl shadow-lg w-80">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center">
+                  <div className="bg-white/20 w-12 h-12 rounded-full flex items-center justify-center">
+                    <Shirt className="w-6 h-6" />
+                  </div>
+                  <div className="ml-4">
+                    <h3 className="text-lg font-bold">Premium Care</h3>
+                    <p className="text-sm">for Every Fabric</p>
+                  </div>
                 </div>
-                <div className="ml-4 flex-1 mr-6">
-                  <h3 className="text-lg font-bold">Premium Care</h3>
-                  <p className="text-sm">for Every Fabric</p>
-                </div>
-                <div className="w-10 h-10 rounded-full border-2 border-white flex items-center justify-center">
-                  <span className="text-xs font-bold">4</span>
+                <div className="w-6 h-6 rounded-full bg-[#0D1E4C] flex items-center justify-center ml-4">
+                  <div className="w-2 h-2 rounded-full bg-white"></div>
                 </div>
               </div>
             </div>
             
             {/* Card 5: 4.9★ Rated on Google - positioned even more to the left */}
-            <div ref={card5Ref} className="bg-[#4A7AFF] text-white p-5 rounded-2xl shadow-lg max-w-xs mr-12 lg:mr-20">
-              <div className="flex items-center">
-                <div className="bg-white/20 w-12 h-12 rounded-full flex items-center justify-center">
-                  <Star className="w-6 h-6" />
+            <div ref={card5Ref} className="bg-[#4A7AFF] text-white p-6 rounded-2xl shadow-lg w-80 mr-12 lg:mr-20">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center">
+                  <div className="bg-white/20 w-12 h-12 rounded-full flex items-center justify-center">
+                    <Star className="w-6 h-6" />
+                  </div>
+                  <div className="ml-4">
+                    <h3 className="text-lg font-bold">4.9★ Rated</h3>
+                    <p className="text-sm">on Google</p>
+                  </div>
                 </div>
-                <div className="ml-4 flex-1 mr-6">
-                  <h3 className="text-lg font-bold">4.9★ Rated</h3>
-                  <p className="text-sm">on Google</p>
-                </div>
-                <div className="w-10 h-10 rounded-full border-2 border-white flex items-center justify-center">
-                  <span className="text-xs font-bold">5</span>
+                <div className="w-6 h-6 rounded-full bg-[#0D1E4C] flex items-center justify-center ml-4">
+                  <div className="w-2 h-2 rounded-full bg-white"></div>
                 </div>
               </div>
             </div>

@@ -60,18 +60,20 @@ export default function Navbar() {
 
   return (
     <div className="relative" ref={menuRef}>
-      <nav className={`fixed w-full z-50 flex justify-center items-center px-4 py-3 transition-transform duration-300 ${visible ? 'translate-y-0' : '-translate-y-full'}`}>
-        <div className="flex justify-between items-center w-full max-w-[1200px] h-[64px] bg-[#0D1E4C] rounded-[64px] px-4">
+      <nav className={`fixed w-full z-50 flex justify-center items-center px-4 py-4 transition-transform duration-300 ${visible ? 'translate-y-0' : '-translate-y-full'}`}>
+        <div className="flex justify-between items-center w-full max-w-[1200px] min-h-[80px] bg-[#0D1E4C] rounded-[64px] px-6">
           {/* Logo - always visible */}
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
-              <Image 
-                src="/logo.png" 
-                alt="Self Service Laundrymat Logo" 
-                width={42} 
-                height={42} 
-                className="mr-3 rounded-full" 
-              />
+              <div className="flex items-center justify-center mr-3">
+                <Image 
+                  src="/logotrans.png" 
+                  alt="Self Service Laundrymat Logo" 
+                  width={48} 
+                  height={48} 
+                  className="" 
+                />
+              </div>
               <span className="text-[20px] font-semibold tracking-tight text-[#F4F3F0] leading-6">
                 Self Service Laundromat
               </span>
