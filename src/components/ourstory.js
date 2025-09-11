@@ -100,7 +100,7 @@ export default function OurStory() {
             <FadeInElement>
               <h2 className="text-5xl font-bold leading-tight">
                 <span className="text-[#0B1B32]">Solving Laundry </span>
-                <span className="text-[#8AA8CF]">Problems</span>
+                <span className="text-[#2B7FFF]">Problems</span>
                 <span className="text-[#0B1B32]"> One Load at A Time</span>
               </h2>
             </FadeInElement>
@@ -144,52 +144,50 @@ export default function OurStory() {
             </div>
 
             {/* Right side - Timeline */}
-            <div className="relative min-h-[600px] flex items-center">
-              {/* Timeline container */}
-              <div ref={timelineRef} className="relative w-full h-full py-12">
+            <div className="relative flex items-start">
+              {/* Timeline container - matches left content height */}
+              <div ref={timelineRef} className="relative w-full h-full">
                 {/* Vertical timeline line background */}
-                <div className="absolute left-1/2 transform -translate-x-1/2 top-0 bottom-0 w-2 bg-gray-100 rounded-full"></div>
+                <div className="absolute left-12 top-0 bottom-0 w-1 bg-gray-200 rounded-full"></div>
                 
                 {/* Animated progress line */}
                 <div 
                   ref={progressRef} 
-                  className="absolute left-1/2 transform -translate-x-1/2 top-0 w-2 bg-[#4A7AFF] rounded-full"
+                  className="absolute left-12 top-0 w-1 bg-[#4A7AFF] rounded-full"
                   style={{ height: 0 }}
                 ></div>
                 
-                {/* Timeline events */}
-                <div className="relative">
+                {/* Timeline events - distributed evenly to match left content */}
+                <div className="relative h-full flex flex-col justify-between py-4" style={{ minHeight: '500px' }}>
                   {timelineEvents.map((event, index) => (
                     <div 
                       key={index} 
-                      className={`flex items-center ${index !== 0 ? 'mt-32' : ''} relative`}
+                      className="flex items-center relative"
                     >
                       {/* Circle marker on timeline */}
                       <div 
                         ref={el => circleRefs.current[index] = el}
-                        className="absolute left-1/2 transform -translate-x-1/2 w-12 h-12 bg-[#4A7AFF] text-white font-bold text-lg rounded-full border-4 border-white shadow-lg flex items-center justify-center z-10"
+                        className="absolute left-8 w-8 h-8 bg-[#4A7AFF] text-white font-bold text-xs rounded-full border-2 border-white shadow-lg flex items-center justify-center z-10"
                       >
                         {index + 1}
                       </div>
                       
-                      {/* Card - alternating sides */}
+                      {/* Card - all on right side */}
                       <div 
                         ref={el => cardRefs.current[index] = el}
-                        className={`w-5/12 ${index % 2 === 0 ? 'ml-auto pl-12' : 'mr-auto pr-12 text-right'}`}
+                        className="ml-20 w-full max-w-sm"
                       >
-                        {/* Content card with enhanced styling */}
-                        <div className="bg-white rounded-xl shadow-lg p-6 border border-blue-100 hover:shadow-xl transition-shadow duration-300">
-                          <div className="uppercase tracking-wide text-sm text-[#4A7AFF] font-bold">{event.year}</div>
-                          <h3 className="text-2xl font-bold text-[#0B1B32] mt-2">{event.location}</h3>
+                        {/* Content card with rectangular styling */}
+                        <div className="bg-white rounded-lg shadow-md p-4 border border-blue-100 hover:shadow-lg transition-shadow duration-300 relative">
+                          {/* Left arrow pointer */}
+                          <div className="absolute left-0 top-5 w-0 h-0 border-t-[8px] border-t-transparent border-b-[8px] border-b-transparent border-r-[8px] border-r-white transform -translate-x-2"></div>
                           
-                          {/* Decorative element */}
-                          <div className="mt-4 w-12 h-1 bg-[#4A7AFF] rounded-full"></div>
+                          <div className="uppercase tracking-wide text-xs text-[#4A7AFF] font-bold">{event.year}</div>
+                          <h3 className="text-lg font-bold text-[#0B1B32] mt-1 leading-tight">{event.location}</h3>
                         </div>
                         
-                        {/* Connector line */}
-                        <div 
-                          className={`absolute top-1/2 transform -translate-y-1/2 ${index % 2 === 0 ? 'right-full' : 'left-full'} w-12 h-2 bg-[#4A7AFF]`}
-                        ></div>
+                        {/* Connector line - positioned outside the card container */}
+                        <div className="absolute -left-4 top-1/2 transform -translate-y-1/2 w-4 h-0.5 bg-[#4A7AFF]"></div>
                       </div>
                     </div>
                   ))}

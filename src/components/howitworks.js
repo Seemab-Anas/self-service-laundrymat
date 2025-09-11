@@ -89,17 +89,23 @@ export default function HowItWorks() {
   useEffect(() => {
     if (!counterSectionRef.current) return;
     
+    // Ensure ScrollTrigger is registered
+    gsap.registerPlugin(ScrollTrigger);
+    
     // Create the scroll trigger
     const trigger = ScrollTrigger.create({
       trigger: counterSectionRef.current,
-      start: "top 80%", // Trigger when the top of the section hits 80% from the top of the viewport
+      start: "top 80%",
       onEnter: () => animateCounters(),
-      once: true // Only trigger once
+      once: true,
+      id: "counterTrigger"
     });
     
     // Cleanup
     return () => {
-      if (trigger) trigger.kill();
+      if (ScrollTrigger.getById("counterTrigger")) {
+        ScrollTrigger.getById("counterTrigger").kill();
+      }
     };
   }, []);
   

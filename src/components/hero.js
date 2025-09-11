@@ -115,10 +115,10 @@ export default function Hero() {
     <section id="hero" className="bg-[#F6FAFF]">
       <div className="container mx-auto px-6 py-20">
         {/* Heading & Description */}
-        <div className="text-center mb-12">
+        <div className="text-center mb-12 mt-20">
           <h1 ref={headingRef} className="text-6xl md:text-7xl font-extrabold leading-tight text-[#0B1B32]">
             Your
-            <span className="text-[#8AA8CF]"> Laundry, </span>
+            <span className="text-[#2B7FFF]"> Laundry, </span>
             Our
             <br />
             Spin Perfection

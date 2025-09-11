@@ -64,15 +64,17 @@ export default function Navbar() {
         <div className="flex justify-between items-center w-full max-w-[1200px] h-[64px] bg-[#0D1E4C] rounded-[64px] px-4">
           {/* Logo - always visible */}
           <div className="flex items-center">
-            <Link href="/" className="flex items-center text-[20px] tracking-tighter text-[#F4F3F0] leading-6">
+            <Link href="/" className="flex items-center">
               <Image 
                 src="/logo.png" 
                 alt="Self Service Laundrymat Logo" 
                 width={42} 
                 height={42} 
-                className="mr-1 rounded-full" 
+                className="mr-3 rounded-full" 
               />
-              Self Service Laundromat
+              <span className="text-[20px] font-semibold tracking-tight text-[#F4F3F0] leading-6">
+                Self Service Laundromat
+              </span>
             </Link>
           </div>
 
@@ -110,7 +112,7 @@ export default function Navbar() {
               href="https://wa.me/923124205243" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center h-10 px-6 text-base tracking-tighter font-normal leading-6 text-[#171824] bg-[#FAF6E9] rounded-[24px] hover:bg-[#fefefe] transition-colors"
+              className="inline-flex items-center justify-center h-10 px-6 text-base tracking-tighter font-normal leading-6 text-[#0D1E4C] bg-[#F6FAFF] rounded-[24px] hover:bg-[#e6f0ff] transition-colors"
             >
               Contact Us
             </a>
@@ -158,7 +160,7 @@ export default function Navbar() {
                 href="https://wa.me/923124205243" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="w-full h-10 flex items-center justify-center text-base tracking-tighter font-normal leading-6 text-[#171824] bg-[#FAF6E9] rounded-[24px] hover:bg-[#fefefe] transition-colors"
+                className="w-full h-10 flex items-center justify-center text-base tracking-tighter font-normal leading-6 text-[#0D1E4C] bg-[#F6FAFF] rounded-[24px] hover:bg-[#e6f0ff] transition-colors"
                 onClick={() => setIsMenuOpen(false)}
               >
                 Contact Us

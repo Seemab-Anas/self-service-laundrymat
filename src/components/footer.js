@@ -1,7 +1,7 @@
 "use client";
 
 import React from 'react';
-import { Facebook, Instagram, MessageCircle } from 'lucide-react';
+import { Facebook, Instagram, MessageCircle, MapPin } from 'lucide-react';
 import Image from 'next/image';
 
 const footer = () => {
@@ -15,12 +15,12 @@ const footer = () => {
   return (
     <footer className="bg-white relative overflow-hidden py-8 flex justify-center">
       {/* Blue capsule containing all content */}
-      <div className="bg-[#38A5F4] w-[90%] rounded-[40px] py-12 px-6 relative z-10 text-white shadow-xl">
+      <div className="bg-[#0D1E4C] w-[90%] rounded-[40px] py-12 px-6 relative z-10 text-white shadow-xl">
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row items-center justify-between gap-8">
             {/* Left side with logo */}
             <div className="flex flex-col items-center md:items-start">
-              <div className="relative w-24 h-24 rounded-full overflow-hidden border-4 border-white mb-4">
+              <div className="relative w-24 h-24 rounded-full overflow-hidden border-4 border-white mb-4 bg-white p-2 shadow-lg">
                 <Image 
                   src="/logo.png" 
                   alt="Company Logo" 
@@ -58,6 +58,25 @@ const footer = () => {
           </div>
           
           {/* Social icons and copyright */}
+          {/* Branch Addresses */}
+          <div className="mt-8 flex flex-wrap justify-center gap-4 text-sm text-white/80">
+            <div className="flex items-center gap-2">
+              <MapPin size={16} className="text-blue-300" />
+              <span>2021 Gulberg, Lahore</span>
+            </div>
+            <div className="hidden md:block">•</div>
+            <div className="flex items-center gap-2">
+              <MapPin size={16} className="text-blue-300" />
+              <span>2024 Johar Town, Lahore</span>
+            </div>
+            <div className="hidden md:block">•</div>
+            <div className="flex items-center gap-2">
+              <MapPin size={16} className="text-blue-300" />
+              <span>2025 Quaid e Azam University, Islamabad</span>
+            </div>
+          </div>
+
+          {/* Copyright and Social */}
           <div className="mt-12 pt-8 border-t border-white/20 flex flex-col md:flex-row justify-between items-center">
             <p className="text-white/90 mb-4 md:mb-0">Copyright © 2025 Self Service Laundromat. All Rights Reserved</p>
             

@@ -9,7 +9,7 @@ export default function Services() {
         <FadeInElement>
           <h2 className="text-5xl font-bold leading-tight">
             <span className="text-[#0B1B32]">A wide range </span>
-            <span className="text-[#8AA8CF]">of services</span>
+            <span className="text-[#2B7FFF]">of services</span>
           </h2>
           <p className="mt-6 max-w-3xl mx-auto text-[#26415E] text-xl leading-relaxed">
             Complete laundry solutions for every fabric and occasion. Professional care that handles all your cleaning needs with expertise you can trust.

@@ -15,7 +15,7 @@ const FAQItem = ({ question, answer }) => {
   return (
     <div 
       ref={cardRef}
-      className="bg-[#1E2939] rounded-3xl shadow-lg cursor-pointer mb-4 hover:shadow-xl transition-all duration-300 w-full text-white"
+      className="bg-[#0D1E4C] rounded-3xl shadow-lg cursor-pointer mb-4 hover:shadow-xl transition-all duration-300 w-full text-white"
       onClick={toggleFAQ}
     >
       <div className="p-6 flex flex-col h-full">
@@ -76,7 +76,7 @@ const FAQ = () => {
         <div className="text-center mb-16">
           <h2 className="text-5xl font-bold leading-tight">
             <span className="text-[#0B1B32]">Got Questions? </span>
-            <span className="text-[#8AA8CF]">We've Got Answers</span>
+            <span className="text-[#2B7FFF]">We've Got Answers</span>
           </h2>
           <p className="mt-6 max-w-3xl mx-auto text-[#26415E] text-xl leading-relaxed">
             Explore common questions about our laundry pickup and delivery service
@@ -98,7 +98,7 @@ const FAQ = () => {
           <div className="w-full lg:w-1/2">
             <div className="relative w-full max-w-lg mx-auto lg:mx-0">
               <img 
-                src="/faq/bg.jpg" 
+                src="/faq/bg.png" 
                 alt="Laundry FAQ" 
                 className="rounded-3xl object-cover w-full h-[600px] shadow-lg"
               />

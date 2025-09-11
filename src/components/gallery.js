@@ -17,7 +17,7 @@ export default function Gallery() {
       <div className="text-center mb-16">
         <h2 className="text-5xl font-bold leading-tight">
           <span className="text-[#0B1B32]">Our Laundry </span>
-          <span className="text-[#8AA8CF]">Gallery</span>
+          <span className="text-[#2B7FFF]">Gallery</span>
         </h2>
         <p className="mt-6 max-w-3xl mx-auto text-[#26415E] text-xl leading-relaxed">
           Take a look at our modern facilities and premium laundry services

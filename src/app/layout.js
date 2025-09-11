@@ -1,13 +1,13 @@
-import { Roboto } from "next/font/google";
+import { Manrope } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/navbar";
 import WhatsAppChat from "@/components/WhatsApp";
 import SmoothScroll from "@/components/SmoothScroll";
 
-const roboto = Roboto({
-  weight: ['300', '400', '500', '700'],
+const manrope = Manrope({
   subsets: ["latin"],
-  variable: "--font-roboto",
+  display: 'swap',
+  variable: '--font-manrope',
 });
 
 export const metadata = {
@@ -28,7 +28,7 @@ export default function RootLayout({ children }) {
         <meta name="theme-color" content="#ffffff" />
       </head>
       <body
-        className={`${roboto.variable} font-sans antialiased`}
+        className={`${manrope.variable} font-sans`}
       >
         <SmoothScroll>
           <Navbar />

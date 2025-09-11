@@ -52,7 +52,7 @@ export default function Testimonials() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {testimonials.map((testimonial, index) => (
             <FadeInElement key={testimonial.id} delay={index * 0.2} direction="up" distance={40}>
-              <div className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+              <div className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 h-full flex flex-col">
                 {/* Profile Image */}
                 <div className="flex justify-center mb-6">
                   <div className="w-20 h-20 rounded-full overflow-hidden bg-blue-100 p-1">
@@ -75,7 +75,7 @@ export default function Testimonials() {
                 </div>
 
                 {/* Testimonial Text */}
-                <p className="text-gray-600 text-center mb-6 leading-relaxed">
+                <p className="text-gray-600 text-center mb-6 leading-relaxed flex-grow">
                   {testimonial.text}
                 </p>
 
