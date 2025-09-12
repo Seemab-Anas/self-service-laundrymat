@@ -1,24 +1,20 @@
 "use client"
 import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Cloud, Truck, Shirt } from 'lucide-react';
 import FadeInElement from './FadeInElement';
 
 export default function HowItWorks() {
-  // Register ScrollTrigger plugin
-  useEffect(() => {
-    gsap.registerPlugin(ScrollTrigger);
-  }, []);
-  
   // Refs for counter elements
   const counterSectionRef = useRef(null);
   const counterRefs = useRef([]);
+  const [hasAnimated, setHasAnimated] = useState(false);
   
   // State to store the displayed counter values
   const [counterValues, setCounterValues] = useState([
     "0", "0", "0", "0%"
   ]);
+  
   // Original target values for counters
   const stats = [
     { number: "9000+", label: "Items Cleaned" },  
@@ -52,6 +48,9 @@ export default function HowItWorks() {
 
   // Counter animation function
   const animateCounters = () => {
+    if (hasAnimated) return;
+    setHasAnimated(true);
+    
     // Parse the target values
     const targetValues = stats.map(stat => {
       const value = stat.number.replace(/[^0-9]/g, '');
@@ -84,30 +83,33 @@ export default function HowItWorks() {
       });
     });
   };
-  
-  // Set up ScrollTrigger
+
+  // Use Intersection Observer instead of ScrollTrigger
   useEffect(() => {
     if (!counterSectionRef.current) return;
-    
-    // Ensure ScrollTrigger is registered
-    gsap.registerPlugin(ScrollTrigger);
-    
-    // Create the scroll trigger
-    const trigger = ScrollTrigger.create({
-      trigger: counterSectionRef.current,
-      start: "top 80%",
-      onEnter: () => animateCounters(),
-      once: true,
-      id: "counterTrigger"
-    });
-    
-    // Cleanup
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting && !hasAnimated) {
+            animateCounters();
+          }
+        });
+      },
+      {
+        threshold: 0.3,
+        rootMargin: '0px 0px -20% 0px'
+      }
+    );
+
+    observer.observe(counterSectionRef.current);
+
     return () => {
-      if (ScrollTrigger.getById("counterTrigger")) {
-        ScrollTrigger.getById("counterTrigger").kill();
+      if (counterSectionRef.current) {
+        observer.unobserve(counterSectionRef.current);
       }
     };
-  }, []);
+  }, [hasAnimated]);
   
   return (
     <div className="relative bg-white py-32">

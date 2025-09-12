@@ -20,9 +20,9 @@ const footer = () => {
           <div className="flex flex-col md:flex-row items-center justify-between gap-8">
             {/* Left side with logo */}
             <div className="flex flex-col items-center md:items-start">
-              <div className="relative w-24 h-24 rounded-full overflow-hidden border-4 border-white mb-4 bg-white p-2 shadow-lg">
+              <div className="relative w-24 h-24 mb-4">
                 <Image 
-                  src="/logo.png" 
+                  src="/logotrans.png" 
                   alt="Company Logo" 
                   fill
                   className="object-contain"
@@ -67,7 +67,7 @@ const footer = () => {
             <div className="hidden md:block">•</div>
             <div className="flex items-center gap-2">
               <MapPin size={16} className="text-blue-300 flex-shrink-0" />
-              <span>231 PIA Main Boulevard, Johar Town, Lahore</span>
+              <span>231 C PIA Main Boulevard, Johar Town, Lahore</span>
             </div>
             <div className="hidden md:block">•</div>
             <div className="flex items-center gap-2">
